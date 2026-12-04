@@ -10,12 +10,12 @@
     {
       "name": "omp-antigravity-bridge",
       "description": "Gemini models through the Antigravity CLI (agy) for OMP, plus the AskAntigravity delegation tool. OMP port of @estebanforge/pi-antigravity-bridge.",
-      "version": "1.17.2-omp.4",
+      "version": "1.20.0-omp.1",
       "source": {
         "source": "github",
         "repo": "trozzelle/omp-antigravity-bridge",
-        "ref": "v1.17.2-omp.4-bundle",
-        "sha": "127f95a561b140b46afd38696a14e310dbe81a2c"
+        "ref": "v1.20.0-omp.1-bundle",
+        "sha": "8808ed28f8c4525747d1df9e23dc1fd0bbc0607a"
       },
       "homepage": "https://github.com/trozzelle/omp-antigravity-bridge/blob/main/docs/OMP.md",
       "license": "MIT",
